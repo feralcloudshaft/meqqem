@@ -1,0 +1,49 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+================================================================
+  BOT DE OFERTAS (TELEGRAM + WHATSAPP)  —  COMECE AQUI
+================================================================
+
+Este bot posta promocoes (Mercado Livre, Shopee, Amazon,
+AliExpress e Terabyte) no seu canal/grupo do Telegram e/ou do
+WhatsApp com os SEUS links de afiliado.
+
+----------------------------------------------------------------
+  JEITO FACIL (recomendado): PAINEL GRAFICO
+----------------------------------------------------------------
+
+  >>> De 2 cliques no arquivo  PAINEL.bat  <<<
+
+Ele prepara tudo sozinho e abre um painel no seu navegador, onde
+voce:
+  - conecta o WhatsApp lendo o QR code e escolhe canal ou grupo;
+  - preenche a configuracao em formulario (sem mexer em arquivos);
+  - descobre os IDs do Telegram com um botao;
+  - instala o navegador e faz o login do Mercado Livre por botoes;
+  - gera previa de links avulsos e posta com 1 clique;
+  - liga/desliga o bot e ve tudo funcionando ao vivo.
+
+Na primeira vez ele pode pedir para instalar o "uv" ou "Node.js"
+(o Node.js e usado apenas se voce for conectar o WhatsApp).
+
+Antes de comecar voce precisa de (conforme o que for usar):
+  - Para Telegram: token do @BotFather + canal com bot como ADMIN.
+  - Para WhatsApp: um chip secundario + canal (admin) ou grupo.
+  - Suas contas de afiliado (ML / Shopee / Amazon / AliExpress / Terabyte).
+
+O passo a passo completo esta no arquivo README.md.
+
+----------------------------------------------------------------
+  DEU ERRO "Failed to spawn: python"?
+----------------------------------------------------------------
+E o Smart App Control do Windows 11. Aperte a tecla Windows,
+digite "Controle inteligente de aplicativos", abra, marque
+DESATIVADO, confirme e reinicie o PC. (Nao desliga o antivirus.)
+
+----------------------------------------------------------------
+  IMPORTANTE
+----------------------------------------------------------------
+- Use um CHIP SEPARADO para o WhatsApp (automacao nao oficial
+  pode sofrer restricoes).
+- Avise no seu canal/grupo que sao links de afiliado.
+- NUNCA compartilhe o arquivo .env nem a pasta data/.
+================================================================

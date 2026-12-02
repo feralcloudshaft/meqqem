@@ -1,0 +1,17 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+.git
+.gitignore
+.venv
+__pycache__
+*.pyc
+*.pyo
+.env
+data/pw-browsers
+data/ml_profile
+data/whatsapp-auth
+data/tb_profile
+data/ofertas.db
+data/*.html
+ponte/node_modules
+ofertas-whatsapp
+*.bat

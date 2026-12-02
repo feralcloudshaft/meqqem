@@ -1,0 +1,8 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+python-telegram-bot[job-queue]>=21.6
+requests>=2.32
+beautifulsoup4>=4.12
+lxml>=5.2
+python-dotenv>=1.0
+PyYAML>=6.0
+playwright>=1.47

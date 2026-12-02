@@ -1,0 +1,18 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[project]
+name = "bot-ofertas"
+version = "0.2.0"
+description = "Bot de ofertas para Telegram e WhatsApp com links de afiliado (ML, Shopee, Amazon, AliExpress, Terabyte)"
+requires-python = ">=3.12"
+dependencies = [
+    "python-telegram-bot[job-queue]>=21.6",
+    "requests>=2.32",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.2",
+    "python-dotenv>=1.0",
+    "PyYAML>=6.0",
+    "playwright>=1.47",
+]
+
+[tool.uv]
+package = false
